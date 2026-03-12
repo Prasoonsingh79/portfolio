@@ -90,19 +90,18 @@ const WhatIDo = () => {
               <h3>FRONTEND</h3>
               <h4>Building Interactive UIs</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                Crafting performant, responsive web applications using modern frameworks.
+                Developed scalable dashboards with real-time updates and seamless user experiences.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                {/* <div className="what-tags">Angular</div> */}
                 <div className="what-tags">Next.js</div>
+                <div className="what-tags">React.js</div>
                 <div className="what-tags">TypeScript</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Material UI</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">Streamlit</div>
+                <div className="what-tags">Tailwind CSS</div>
+                <div className="what-tags">HTML5 & CSS3</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +125,22 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>BACKEND & AI</h3>
+              <h4>Scalable Systems & ML</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Designing robust APIs and AI-powered systems. From LLM-powered agents
+                to computer vision models, I build intelligent backends that scale.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Node.js</div>
-                <div className="what-tags">NestJS</div>
                 <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">Flask & Django</div>
                 <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Microservices</div>
-                {/* <div className="what-tags">Python</div> */}
+                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">TensorFlow</div>
+                <div className="what-tags">Computer Vision</div>
+                <div className="what-tags">RAG & LangChain</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -1,8 +1,6 @@
 import {
   FaGithub,
-  FaInstagram,
   FaLinkedinIn,
-  
 } from "react-icons/fa6";
 import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
@@ -60,27 +58,22 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href="https://github.com/0Aryan1" target="_blank">
+          <a href="https://github.com/Prasoonsingh79" target="_blank">
             <FaGithub />
           </a>
         </span>
         <span>
-          <a href="https://www.linkedin.com/in/aryan-aagrawal/" target="_blank">
+          <a href="https://www.linkedin.com/in/prasoon-singh-b26777253/" target="_blank">
             <FaLinkedinIn />
           </a>
         </span>
-        {/* <span>
-          <a href="https://x.com/rajeshchityal" target="_blank">
-            <FaXTwitter />
-          </a>
-        </span> */}
-        <span>
-          <a href="https://www.instagram.com/sos_aryan/" target="_blank">
-            <FaInstagram />
-          </a>
-        </span>
       </div>
-      <a className="resume-button" href="#">
+      <a
+        className="resume-button"
+        href="https://drive.google.com/file/d/1dSfO_Y0CIXXhRxHtqAromiYGEQCdO7KP/view?usp=drivesdk"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <HoverLinks text="RESUME" />
         <span>
           <TbNotes />

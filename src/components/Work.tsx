@@ -7,48 +7,39 @@ import project1 from "../assets/project-1.png";
 import project2 from "../assets/project-2.png";
 import project3 from "../assets/project-3.png";
 import project4 from "../assets/project-4.png";
-import project5 from "../assets/project-5.jpg";
 
 const projects = [
   {
-    title: "Zingr",
-    category: "Food Discovery & Ordering Platform",
-    tools: "React.js, React Router, Vite, Axios, Node.js, Express.js, MongoDB, ImageKit",
+    title: "AI SaaS Agent for End Users",
+    category: "Multi-agent AI SaaS platform",
+    tools: "Next.js, Node.js, PostgreSQL, LangChain",
     image: project1,
-    github:"https://github.com/0Aryan1/Zingr" ,
-    demo: "https://zingr-eta.vercel.app/register",
+    github: "https://github.com/Prasoonsingh79/AI-SAAS-AGENT-",
+    demo: "#",
   },
   {
-    title: "DealDrop",
-    category: "an intelligent price tracking platform for e-commerce",
-    tools: "Next.js, React, Supabase, Firecrawl API, Resend, Recharts",
+    title: "Real-Time School Management Dashboard",
+    category: "Role-based dashboards for educational institutions",
+    tools: "Clerk, Next.js, Real-time updates, Pagination",
     image: project2,
-    github: "https://github.com/0Aryan1/DealDrop",
-    demo: "https://deal-drop-jade.vercel.app/",
+    github: "https://github.com/Prasoonsingh79/Real-Time-School-Managment-Dashboard-",
+    demo: "#",
   },
   {
-    title: "The Jargonaut",
-    category: "The Jargonaut is a blog-style web application focused on exploring topics in corporate law",
-    tools: "React.js, Appwrite, Redux Toolkit, React Hook Form, TinyMCE",
+    title: "Image Captioning & Segmentation Web App",
+    category: "ML web app for captioning and segmentation",
+    tools: "Streamlit, ResNet-50, LSTM, Mask R-CNN",
     image: project3,
-     github: "https://github.com/0Aryan1/JARGONAUT",
-    demo: "https://www.thejargonaut.in.net/"
+    github: "https://github.com/Prasoonsingh79/IMAGE-CAPTION-AND-SEGEMNTATION",
+    demo: "#",
   },
   {
-    title: "VIFS",
-    category: " web app for sharing GIFs, stickers, and memes",
-    tools: "HTML, TailwindCSS, React, JavaScript",
+    title: "Voice AI Interviewer",
+    category: "AI-powered Voice Interview Assistant",
+    tools: "AI, Voice Interface, Web Technologies",
     image: project4,
-    github: "https://github.com/0Aryan1/VIFSS_APP",
-    demo: "https://vifss-app-918n.vercel.app"
-  },
-  {
-    title: "Movie Hub",
-    category: "fully responsive movie and TV show web app",
-    tools: "HTML, TailwindCSS, JavaScript, React, Material UI, TMDB API",
-    image: project5,
-    github: "https://github.com/0Aryan1/Movie-Hub",
-    demo: "https://movie-hub-sage-nine.vercel.app"
+    github: "https://github.com/Prasoonsingh79/Voice--AI-Interviewer-",
+    demo: "#",
   },
 ];
 

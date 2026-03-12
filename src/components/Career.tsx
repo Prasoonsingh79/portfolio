@@ -15,16 +15,55 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Frontend Developer</h4>
-                <h5>Swapple Solutions Pvt. Ltd.</h5>
+                <h4>SDE Intern</h4>
+                <h5>Bluestock™ (Remote)</h5>
               </div>
-              <h3>2025</h3>
+              <h3>Jul 2025 - Aug 2025</h3>
             </div>
             <ul>
-              <li>Developed and maintained responsive user interfaces using React.js, ensuring seamless performance across devices and improving overall user accessibility by 35%.</li>
-              <li>Implemented secure frontend authentication flows, improving user onboarding efficiency and reducing login-related issues by 30%.</li>
-              <li>Integrated and managed APIs with proper CORS handling, asynchronous data fetching, and dynamic UI rendering, reducing data-related UI errors by 40%.</li>
-              <li>Optimized frontend performance and code reusability using modular components and state management, decreasing page load time by 25% and improving maintainability.</li>
+              <li>Worked as a Software Development Engineer Intern contributing to remote projects.</li>
+              <li>Completed development assignments during the course of the internship.</li>
+            </ul>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Full Stack Development Intern</h4>
+                <h5>Nimbus Adcom Pvt. Ltd., Noida</h5>
+              </div>
+              <h3>Jun 2025 - Aug 2025</h3>
+            </div>
+            <ul>
+              <li>Developed scalable dashboards using Next.js, React, Prisma, and PostgreSQL.</li>
+              <li>Worked on backend APIs, database modeling, and production-grade deployment.</li>
+              <li>Implemented authentication, role-based access, and optimized queries.</li>
+            </ul>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Web Development Intern</h4>
+                <h5>Zidio Development (Remote)</h5>
+              </div>
+              <h3>May 2025 - Jun 2025</h3>
+            </div>
+            <ul>
+              <li>Built responsive web applications using HTML, CSS, JavaScript, and React.</li>
+              <li>Integrated RESTful APIs for seamless data flow and dynamic UI updates.</li>
+              <li>Collaborated with designers and backend teams to deliver production-ready features.</li>
+            </ul>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>B.Tech in Computer Science and Engineering</h4>
+                <h5>SRMS College of Engineering, Technology & Research</h5>
+              </div>
+              <h3>2022 - 2026</h3>
+            </div>
+            <ul>
+              <li>Pursuing Bachelor of Technology with a focus on Computer Science.</li>
+              <li>Current CGPA: 8.3</li>
             </ul>
           </div>
           {/* <div className="career-info-box">

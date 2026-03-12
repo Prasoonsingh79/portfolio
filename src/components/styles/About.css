@@ -19,15 +19,129 @@
   font-size: 25px;
   text-transform: uppercase;
   letter-spacing: 7px;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--accentColor);
+  margin-bottom: 20px;
 }
 
 .about-me p {
-  font-size: 33px;
+  font-size: 1.2rem;
   font-weight: 300;
-  line-height: 36px;
-  letter-spacing: 1px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Stylish Terminal Container */
+.stylish-box {
+  background: rgba(10, 10, 15, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 
+              0 0 20px rgba(var(--accentColorRGB), 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stylish-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), 
+              0 0 30px rgba(var(--accentColorRGB), 0.15);
+}
+
+.terminal-header {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 8px;
+  margin-right: 20px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27c93f; }
+
+.terminal-title {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+}
+
+.terminal-body {
+  padding: 30px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Text Highlights */
+.prompt {
+  color: #00ff88;
+  font-weight: bold;
+  margin-right: 10px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.prompt::after {
+  content: "_";
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from, to { color: transparent; }
+  50% { color: #00ff88; }
+}
+
+.highlight-name {
+  color: #00f2fe;
+  font-weight: 500;
+  text-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+}
+
+.highlight-location {
+  color: #ff00ff;
+  font-weight: 400;
+}
+
+.highlight-role {
+  color: #f9d423;
+  font-weight: 500;
+}
+
+.highlight-tech {
+  color: #00ff88;
+  font-weight: 500;
+}
+
+.highlight-degree {
+  color: #64ffda;
+  font-style: italic;
+}
+
+.highlight-college {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: underline;
+  text-decoration-color: var(--accentColor);
+}
+
+.highlight-cgpa {
+  background: linear-gradient(90deg, #f9d423, #ff4e50);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
 }
 
 @media only screen and (min-width: 600px) {
@@ -67,5 +181,42 @@
   .about-me p {
     font-size: 2.5rem;
     line-height: 2.7rem;
+  }
+}
+
+.about-achievements {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.about-achievements li {
+  font-size: 1.1rem;
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.3s ease;
+}
+
+.about-achievements li:hover {
+  color: #f9d423;
+}
+
+.about-achievements li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accentColor);
+  font-weight: bold;
+}
+
+@media only screen and (min-width: 1025px) {
+  .about-achievements li {
+    font-size: 1.4vw;
+    margin-bottom: 1vw;
   }
 }
